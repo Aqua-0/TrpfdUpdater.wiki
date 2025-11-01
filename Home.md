@@ -2,7 +2,7 @@
 
 Short links:
 - [Quickstart](./Quickstart)
-- [Mods Merger](./mods-merger.md)
+- [Mods Merger](./Mods-Merger)
 - [Overlay](./overlay.md)
 - [Conflicts and Summary](./conflicts-summary.md)
 - [Troubleshooting](./troubleshooting.md)
