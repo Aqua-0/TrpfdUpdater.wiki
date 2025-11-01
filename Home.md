@@ -3,10 +3,9 @@
 Short links:
 - [Quickstart](./Quickstart)
 - [Mods Merger](./Mods-Merger)
-- [Overlay](./overlay.md)
-- [Conflicts and Summary](./conflicts-summary.md)
-- [Troubleshooting](./troubleshooting.md)
-- [FAQ](./faq.md)
+- [Overlay](./Overlay)
+- [Conflicts and Summary](./Conflicts-Summary)
+- [Troubleshooting](./Troubleshooting)
 
 ---
 
