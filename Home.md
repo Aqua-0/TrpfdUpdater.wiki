@@ -1,7 +1,7 @@
 # TRPFD Manager Docs
 
 Short links:
-- [Quickstart](./quickstart.md)
+- [Quickstart](./Quickstart)
 - [Mods Merger](./mods-merger.md)
 - [Overlay](./overlay.md)
 - [Conflicts and Summary](./conflicts-summary.md)
